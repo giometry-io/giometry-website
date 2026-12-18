@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giometry.io — Engineers who can defend what they build</title>
+<meta name="description" content="A 16-month programme that teaches engineers to understand systems where they actually break, then proves it with evidence a recruiter can trust. Beta cohort 01, February 2027.">
+<link rel="canonical" href="https://giometry.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://giometry.io/">
+<meta property="og:title" content="Giometry.io — Engineers who can defend what they build">
+<meta property="og:description" content="16 months. Seven capstones. Every line written by hand, and defended in a viva. Beta cohort 01 starts February 2027.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#043e3f">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#ffffff;font-family:Inter,sans-serif;color:#043e3f;-webkit-font-smoothing:antialiased}
+a{color:#043e3f;transition:color .2s}a:hover{color:#f99c0b}
+h1,h2,h3{font-family:Poppins,sans-serif;margin:0;letter-spacing:-0.02em;line-height:1.1}
+p{margin:0;line-height:1.6}
+.wrap{max-width:1180px;margin:0 auto;padding:0 56px}
+.sec{padding:116px 0;scroll-margin-top:76px}
+.eye{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;margin:0 0 16px}
+.h2{font-size:50px;font-weight:600;letter-spacing:-0.03em}
+.lede{font-size:19px;color:#466e6c;max-width:620px;margin-top:18px}
+.card{background:#ffffff;border-radius:14px;padding:26px;box-shadow:0 1px 2px rgba(4,62,63,.05),0 10px 26px rgba(4,62,63,.06),inset 0 0 0 1px rgba(4,62,63,.1);transition:transform .32s,box-shadow .32s}
+.card:hover{transform:translateY(-5px);box-shadow:0 2px 4px rgba(4,62,63,.07),0 22px 46px rgba(4,62,63,.13),inset 0 0 0 1px rgba(4,62,63,.16)}
+.grid{display:grid;gap:18px;margin-top:40px}
+.mono{font-family:'IBM Plex Mono',monospace}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:15px;padding:14px 25px;border-radius:11px;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(4,62,63,.22)}
+.ct{font-size:14.5px;color:#466e6c;line-height:1.55;margin-top:7px}
+.nl{position:relative;color:#043e3f;text-decoration:none;font-size:15px}
+.nl::after{content:"";position:absolute;left:0;bottom:-7px;height:2px;width:0;background:#f99c0b;transition:width .3s}
+.nl:hover::after{width:100%}
+.ico{width:24px;height:24px;flex:none;stroke:currentColor;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.plate{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:#e6f4ee;color:#0b6b4c;flex:none}
+.plate-d{width:40px;height:40px;border-radius:11px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.12);color:#6fd3aa;flex:none}
+.tag{font-family:'IBM Plex Mono',monospace;font-size:11.5px;background:#e6f4ee;color:#0b6b4c;padding:4px 9px;border-radius:6px;white-space:nowrap}
+.tagd{font-family:'IBM Plex Mono',monospace;font-size:11.5px;background:rgba(255,255,255,.14);color:#6fd3aa;padding:4px 9px;border-radius:6px;white-space:nowrap}
+.tile{transition:transform .3s}.tile:hover{transform:translateY(-4px)}
+@keyframes rv{from{opacity:0;transform:translateY(26px)}}
+@keyframes hero{from{opacity:0;transform:translateY(22px)}}
+@media (prefers-reduced-motion:no-preference){.hv>*{animation:hero .85s cubic-bezier(.2,.7,.25,1) both}.hv>*:nth-child(2){animation-delay:.08s}.hv>*:nth-child(3){animation-delay:.16s}.hv>*:nth-child(4){animation-delay:.26s}.hv>*:nth-child(5){animation-delay:.36s}.hv>*:nth-child(6){animation-delay:.46s}}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.rv{animation:rv 1s linear both;animation-timeline:view();animation-range:entry 2% entry 42%}}}
+@media(max-width:860px){.wrap{padding:0 24px}.sec{padding:76px 0}.h2{font-size:33px}.lede{font-size:17px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div style="width:100%;overflow:hidden;background:#ffffff">
+
+<!-- ============ NAV ============ -->
+<header style="background:#ffffff;padding:16px 0;position:sticky;top:0;z-index:50;box-shadow:0 1px 0 rgba(4,62,63,.14)">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between">
+<a href="#top" style="display:flex;align-items:center;gap:12px;text-decoration:none">
+<svg viewBox="0 0 695.372 494.933" width="44" height="31" aria-hidden="true"><path d="M350.32 0 441.044 158.726H259.597L350.32 0Z" fill="#043e3f"/><path d="M350.32 334.382 441.044 175.656H259.597L350.32 334.382Z" fill="#043e3f"/><path d="M695.372 412.687 554.829 493.829V331.544L695.372 412.687Z" fill="#119b6f"/><path d="M400.056 412.687 540.599 493.829V331.544L400.056 412.687Z" fill="#119b6f"/><path d="M302.704 411.76 158.645 494.933V328.588L302.704 411.76Z" fill="#119b6f"/><path d="M0 411.76 144.059 494.933V328.588L0 411.76Z" fill="#119b6f"/><circle cx="351.379" cy="412.686" r="38.094" fill="#f99c0b"/></svg>
+<span style="display:block">
+<span style="display:block;font-family:Poppins,sans-serif;font-weight:700;font-size:24px;color:#043e3f;letter-spacing:-0.02em;line-height:1.08">Giometry<span style="color:#f99c0b">.io</span></span>
+<span class="mono" style="display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#0b6b4c;font-weight:600;margin-top:3px">Explore. Excel. Evolve.</span>
+</span>
+</a>
+<nav style="display:flex;flex-wrap:wrap;gap:30px;align-items:center">
+<a class="nl" href="#problem">Why</a>
+<a class="nl" href="#method">The method</a>
+<a class="nl" href="#programme">Programme</a>
+<a class="nl" href="#noai">No AI</a>
+<a class="nl" href="#colleges">For colleges</a>
+</nav>
+</div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="top" style="background:#ffffff;padding:92px 0 100px">
+<div class="wrap hv">
+<svg viewBox="0 0 695.372 494.933" width="132" height="94" aria-hidden="true" style="display:block;margin-bottom:32px"><path d="M350.32 0 441.044 158.726H259.597L350.32 0Z" fill="#043e3f"/><path d="M350.32 334.382 441.044 175.656H259.597L350.32 334.382Z" fill="#043e3f"/><path d="M695.372 412.687 554.829 493.829V331.544L695.372 412.687Z" fill="#119b6f"/><path d="M400.056 412.687 540.599 493.829V331.544L400.056 412.687Z" fill="#119b6f"/><path d="M302.704 411.76 158.645 494.933V328.588L302.704 411.76Z" fill="#119b6f"/><path d="M0 411.76 144.059 494.933V328.588L0 411.76Z" fill="#119b6f"/><circle cx="351.379" cy="412.686" r="38.094" fill="#f99c0b"/></svg>
+<div style="display:inline-flex;align-items:center;gap:11px;background:#fff7ea;box-shadow:inset 0 0 0 1.5px rgba(249,156,11,.65);border-radius:999px;padding:10px 20px 10px 15px;margin-bottom:26px"><span style="width:9px;height:9px;border-radius:50%;background:#f99c0b;flex:none"></span><span class="mono" style="font-size:14px;font-weight:600;color:#8a5a00;letter-spacing:.01em">Next batch starts February 2027</span></div>
+<h1 style="font-size:86px;font-weight:700;color:#043e3f;max-width:15ch;letter-spacing:-0.035em">Engineers who can defend what they build</h1>
+<p style="font-size:21px;color:#466e6c;max-width:580px;margin-top:26px">16 months. Seven capstones. Every line written by hand, and defended in a viva.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:38px">
+<a class="btn" href="#colleges" style="background:#043e3f;color:#ffffff">For colleges and placement cells</a>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr));gap:12px;margin-top:64px">
+<div class="tile" style="background:#f5f8f6;border-radius:13px;padding:22px;box-shadow:inset 0 0 0 1px rgba(4,62,63,.13)"><div class="mono" style="font-size:28px;font-weight:600;color:#043e3f">16</div><div style="font-size:13.5px;color:#466e6c;margin-top:5px">months</div></div>
+<div class="tile" style="background:#f5f8f6;border-radius:13px;padding:22px;box-shadow:inset 0 0 0 1px rgba(4,62,63,.13)"><div class="mono" style="font-size:28px;font-weight:600;color:#043e3f">7</div><div style="font-size:13.5px;color:#466e6c;margin-top:5px">capstones</div></div>
+<div class="tile" style="background:#f5f8f6;border-radius:13px;padding:22px;box-shadow:inset 0 0 0 1px rgba(4,62,63,.13)"><div class="mono" style="font-size:28px;font-weight:600;color:#043e3f">5</div><div style="font-size:13.5px;color:#466e6c;margin-top:5px">roles covered</div></div>
+<div class="tile" style="background:#f5f8f6;border-radius:13px;padding:22px;box-shadow:inset 0 0 0 1px rgba(21,101,192,.5)"><div class="mono" style="font-size:28px;font-weight:600;color:#0b5394">₹15,000</div><div style="font-size:13.5px;color:#466e6c;margin-top:5px">+ GST, all in</div></div>
+</div>
+</div>
+</section>
+
+<!-- ============ WHY ============ -->
+<section class="sec" id="problem" style="background:#f5f8f6">
+<div class="wrap rv">
+<p class="eye" style="color:#466e6c">Why this exists</p>
+<h2 class="h2" style="max-width:19ch">Industry used to pay for the gap. It stopped.</h2>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))">
+<div class="card">
+<p class="mono" style="font-size:11.5px;letter-spacing:.13em;color:#0b6b4c;font-weight:600">BEFORE AI</p>
+<h3 style="font-size:22px;font-weight:600;margin-top:12px">Companies absorbed it</h3>
+<p class="ct">They hired freshers who knew very little and trained them in-house.</p>
+</div>
+<div class="card" style="box-shadow:0 1px 2px rgba(4,62,63,.05),0 10px 26px rgba(21,101,192,.14),inset 0 0 0 1.5px rgba(21,101,192,.6)">
+<p class="mono" style="font-size:11.5px;letter-spacing:.13em;color:#0b5394;font-weight:600">NOW</p>
+<h3 style="font-size:22px;font-weight:600;margin-top:12px">Nobody funds zero</h3>
+<p class="ct">Fresher hiring collapsed. You arrive ready, or you don't get hired.</p>
+</div>
+</div>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));margin-top:18px">
+<div class="card" style="padding:24px"><div class="mono" style="font-size:20px;font-weight:600;color:#0b6b4c">01</div><h3 style="font-size:17.5px;font-weight:600;margin-top:10px">Curriculum far behind</h3><p class="ct" style="font-size:14px">Too wide a gap to ignore now.</p></div>
+<div class="card" style="padding:24px"><div class="mono" style="font-size:20px;font-weight:600;color:#0b6b4c">02</div><h3 style="font-size:17.5px;font-weight:600;margin-top:10px">Generated, not understood</h3><p class="ct" style="font-size:14px">Labs done by tools, not students.</p></div>
+<div class="card" style="padding:24px"><div class="mono" style="font-size:20px;font-weight:600;color:#0b6b4c">03</div><h3 style="font-size:17.5px;font-weight:600;margin-top:10px">Surface-level learning</h3><p class="ct" style="font-size:14px">The API, never the layer underneath.</p></div>
+<div class="card" style="padding:24px;box-shadow:0 1px 2px rgba(4,62,63,.05),0 10px 26px rgba(21,101,192,.14),inset 0 0 0 1.5px rgba(21,101,192,.6)"><div class="mono" style="font-size:20px;font-weight:600;color:#0b5394">04</div><h3 style="font-size:17.5px;font-weight:600;margin-top:10px">No proof of skill</h3><p class="ct" style="font-size:14px">A CGPA says studied, not can build.</p></div>
+</div>
+<p style="font-size:27px;font-family:Poppins,sans-serif;font-weight:500;margin-top:48px;max-width:25ch;line-height:1.3">A degree earned with AI doesn't survive a ten-minute interview. <span style="color:#8a5a00">Interviewers can tell.</span></p>
+</div>
+</section>
+
+<!-- ============ RINGS ============ -->
+<section class="sec" style="background:#ffffff">
+<div class="wrap rv">
+<p class="eye" style="color:#466e6c">How it works</p>
+<h2 class="h2" style="max-width:20ch">Learn it. Prove it. Get placed.</h2>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr))">
+<div class="card"><p class="mono" style="font-size:11px;letter-spacing:.14em;color:#466e6c;font-weight:600">RING 1</p><h3 style="font-size:26px;font-weight:600;margin-top:8px">Learn</h3><p class="ct">Daily lessons, daily challenges, code by hand.</p></div>
+<div class="card" style="background:#e6f4ee;box-shadow:0 1px 2px rgba(4,62,63,.05),0 12px 30px rgba(17,155,111,.18),inset 0 0 0 2px #119b6f"><p class="mono" style="font-size:11px;letter-spacing:.14em;color:#0b6b4c;font-weight:600">RING 2 · THE SIGNAL</p><h3 style="font-size:26px;font-weight:600;margin-top:8px">Verify</h3><p class="ct" style="color:#0a5c42">Hidden tests, AI viva on your own code, a scorecard.</p></div>
+<div class="card"><p class="mono" style="font-size:11px;letter-spacing:.14em;color:#466e6c;font-weight:600">RING 3 · PHASED IN</p><h3 style="font-size:26px;font-weight:600;margin-top:8px">Place</h3><p class="ct">Mock interviews, then introductions to companies.</p></div>
+</div>
+</div>
+</section>
+
+<!-- ============ THE MOM METHOD (DARK, FEATURED) ============ -->
+<section id="method" style="background:#043e3f;padding:124px 0;scroll-margin-top:76px">
+<div class="wrap">
+<div class="rv" style="max-width:800px">
+<p class="eye" style="color:#f99c0b">The method</p>
+<h2 class="h2" style="color:#ffffff;font-size:58px;max-width:14ch">Mind of the Mechanic</h2>
+<p style="font-size:21px;color:#cfdedb;margin-top:22px;line-height:1.55">A mechanic doesn't learn the dashboard. They learn the engine — because that is where things break. Every chapter in Giometry is taught the same seven ways, with no exceptions.</p>
+</div>
+<div class="rv" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px;margin-top:52px">
+<div class="tile" style="background:#224b47;border-radius:14px;padding:26px 24px"><div class="mono" style="font-size:30px;font-weight:600;color:#6fd3aa">01</div><p style="font-size:17px;color:#ffffff;margin-top:12px;font-weight:500;line-height:1.4">Start with how things worked before</p></div>
+<div class="tile" style="background:#224b47;border-radius:14px;padding:26px 24px"><div class="mono" style="font-size:30px;font-weight:600;color:#6fd3aa">02</div><p style="font-size:17px;color:#ffffff;margin-top:12px;font-weight:500;line-height:1.4">Show what broke, at the OS and system layer</p></div>
+<div class="tile" style="background:#224b47;border-radius:14px;padding:26px 24px"><div class="mono" style="font-size:30px;font-weight:600;color:#6fd3aa">03</div><p style="font-size:17px;color:#ffffff;margin-top:12px;font-weight:500;line-height:1.4">Introduce the new tool at its most basic level</p></div>
+<div class="tile" style="background:#224b47;border-radius:14px;padding:26px 24px"><div class="mono" style="font-size:30px;font-weight:600;color:#6fd3aa">04</div><p style="font-size:17px;color:#ffffff;margin-top:12px;font-weight:500;line-height:1.4">Rebuild it piece by piece</p></div>
+<div class="tile" style="background:#224b47;border-radius:14px;padding:26px 24px"><div class="mono" style="font-size:30px;font-weight:600;color:#6fd3aa">05</div><p style="font-size:17px;color:#ffffff;margin-top:12px;font-weight:500;line-height:1.4">Demonstrate it with real code</p></div>
+<div class="tile" style="background:#224b47;border-radius:14px;padding:26px 24px"><div class="mono" style="font-size:30px;font-weight:600;color:#6fd3aa">06</div><p style="font-size:17px;color:#ffffff;margin-top:12px;font-weight:500;line-height:1.4">Show where the abstraction leaks</p></div>
+<div class="tile" style="background:#0f5c54;border-radius:14px;padding:26px 24px;box-shadow:inset 0 0 0 1.5px rgba(168,214,255,.7)"><div class="mono" style="font-size:30px;font-weight:600;color:#a8d6ff">07</div><p style="font-size:17px;color:#ffffff;margin-top:12px;font-weight:500;line-height:1.4">Close with reasoning questions to answer</p></div>
+</div>
+</div>
+</section>
+
+<!-- ============ PROGRAMME: COURSES MERGED INTO CAPSTONES ============ -->
+<section class="sec" id="programme" style="background:#ffffff">
+<div class="wrap">
+<div class="rv">
+<p class="eye" style="color:#466e6c">The programme</p>
+<h2 class="h2" style="max-width:20ch">Seven builds, one per layer of a real product</h2>
+<p class="lede">16 months on the SDE-1 track, from February 2027. Every concept is learnt inside a build, from a written spec, unaided — then defended in a pair viva.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:28px">
+<span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">DSA patterns</span><span class="tag">PostgreSQL</span><span class="tag">HTML, CSS, the DOM</span><span class="tag">React and Next.js</span><span class="tag">FastAPI</span><span class="tag">Redis</span><span class="tag">RabbitMQ</span><span class="tag">Operating systems</span><span class="tag">DBMS</span>
+</div>
+</div>
+<div class="rv grid" style="grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))">
+<div class="card" style="padding:24px"><div style="display:flex;align-items:center;gap:14px"><div class="plate" style="background:#e6f4ee;color:#0b6b4c"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.6" y="10.4" width="14.8" height="9.6" rx="2.2"/><path d="M8 10.4V7.6a4 4 0 0 1 8 0v2.8"/></svg></div><span class="mono" style="font-size:11px;letter-spacing:.12em;color:#0b6b4c;font-weight:600">01 · IDENTITY</span></div><h3 style="font-size:19px;font-weight:600;margin-top:16px">Auth Service</h3><p class="ct">Prove I am me, and keep proving it.</p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px"><span class="tag">Sessions</span><span class="tag">Tokens</span><span class="tag">OAuth</span></div></div>
+<div class="card" style="padding:24px"><div style="display:flex;align-items:center;gap:14px"><div class="plate" style="background:#e8f1fb;color:#0b5394"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6.4" rx="6.8" ry="2.7"/><path d="M5.2 6.4v11.2c0 1.5 3.05 2.7 6.8 2.7s6.8-1.2 6.8-2.7V6.4"/><path d="M5.2 12c0 1.5 3.05 2.7 6.8 2.7s6.8-1.2 6.8-2.7"/></svg></div><span class="mono" style="font-size:11px;letter-spacing:.12em;color:#0b5394;font-weight:600">02 · STORAGE</span></div><h3 style="font-size:19px;font-weight:600;margin-top:16px">URL Shortener + DBMS</h3><p class="ct">Where do records live, and how are they found?</p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px"><span class="tag" style="background:#e8f1fb;color:#0b5394">PostgreSQL</span><span class="tag" style="background:#e8f1fb;color:#0b5394">Indexes</span><span class="tag" style="background:#e8f1fb;color:#0b5394">Query plans</span></div></div>
+<div class="card" style="padding:24px"><div style="display:flex;align-items:center;gap:14px"><div class="plate" style="background:#fdf1dd;color:#8a5a00"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17.4a8.4 8.4 0 1 1 16.8 0"/><path d="M12.4 17.4 16 12.6"/></svg></div><span class="mono" style="font-size:11px;letter-spacing:.12em;color:#8a5a00;font-weight:600">03 · GUARDRAIL</span></div><h3 style="font-size:19px;font-weight:600;margin-top:16px">Rate Limiter</h3><p class="ct">Who gets to call me, and how often?</p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px"><span class="tag" style="background:#fdf1dd;color:#8a5a00">Redis</span><span class="tag" style="background:#fdf1dd;color:#8a5a00">Concurrency</span><span class="tag" style="background:#fdf1dd;color:#8a5a00">Race conditions</span></div></div>
+<div class="card" style="padding:24px"><div style="display:flex;align-items:center;gap:14px"><div class="plate" style="background:#f0ecfb;color:#5b3bab"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.4a5.4 5.4 0 0 1 10.8 0c0 3.9 1.5 5.4 1.5 5.4H5.1s1.5-1.5 1.5-5.4Z"/><path d="M10.3 18.4a2 2 0 0 0 3.4 0"/></svg></div><span class="mono" style="font-size:11px;letter-spacing:.12em;color:#5b3bab;font-weight:600">04 · EVENTS</span></div><h3 style="font-size:19px;font-weight:600;margin-top:16px">Async Notifier</h3><p class="ct">Decouple the fast caller from the slow worker.</p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px"><span class="tag" style="background:#f0ecfb;color:#5b3bab">RabbitMQ</span><span class="tag" style="background:#f0ecfb;color:#5b3bab">Retries</span><span class="tag" style="background:#f0ecfb;color:#5b3bab">Idempotency</span></div></div>
+<div class="card" style="padding:24px"><div style="display:flex;align-items:center;gap:14px"><div class="plate" style="background:#e2f3f4;color:#0f6b70"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.6V4.4"/><path d="m7.6 8.8 4.4-4.4 4.4 4.4"/><path d="M4.6 15.4v3a2.2 2.2 0 0 0 2.2 2.2h10.4a2.2 2.2 0 0 0 2.2-2.2v-3"/></svg></div><span class="mono" style="font-size:11px;letter-spacing:.12em;color:#0f6b70;font-weight:600">05 · INGESTION</span></div><h3 style="font-size:19px;font-weight:600;margin-top:16px">File Upload Service</h3><p class="ct">Bytes on the wire: safely, resumably, cheaply.</p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px"><span class="tag" style="background:#e2f3f4;color:#0f6b70">HTTP</span><span class="tag" style="background:#e2f3f4;color:#0f6b70">Streaming</span><span class="tag" style="background:#e2f3f4;color:#0f6b70">Object storage</span></div></div>
+<div class="card" style="padding:24px"><div style="display:flex;align-items:center;gap:14px"><div class="plate" style="background:#fbecf1;color:#9c2a55"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 9h12"/><path d="m12.4 5.6 3.4 3.4-3.4 3.4"/><path d="M20.4 15h-12"/><path d="m11.6 11.6-3.4 3.4 3.4 3.4"/></svg></div><span class="mono" style="font-size:11px;letter-spacing:.12em;color:#9c2a55;font-weight:600">06 · PRESENCE</span></div><h3 style="font-size:19px;font-weight:600;margin-top:16px">WebSockets</h3><p class="ct">HTTP is a letter. Real-time is a phone call.</p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px"><span class="tag" style="background:#fbecf1;color:#9c2a55">Real-time</span><span class="tag" style="background:#fbecf1;color:#9c2a55">React</span><span class="tag" style="background:#fbecf1;color:#9c2a55">Networking</span></div></div>
+<div class="card" style="padding:24px"><div style="display:flex;align-items:center;gap:14px"><div class="plate" style="background:#eef4e0;color:#4f6b10"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.6"/><path d="m15.8 15.8 4.6 4.6"/></svg></div><span class="mono" style="font-size:11px;letter-spacing:.12em;color:#4f6b10;font-weight:600">07 · RETRIEVAL</span></div><h3 style="font-size:19px;font-weight:600;margin-top:16px">Search + Cache-Aside</h3><p class="ct">Find the right thing. Then don't ask twice.</p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px"><span class="tag" style="background:#eef4e0;color:#4f6b10">Semantic search</span><span class="tag" style="background:#eef4e0;color:#4f6b10">Cache-aside</span><span class="tag" style="background:#eef4e0;color:#4f6b10">FastAPI</span></div></div>
+<div class="card" style="padding:24px;background:#043e3f;box-shadow:0 1px 2px rgba(4,62,63,.08),0 14px 34px rgba(4,62,63,.2)"><div style="display:flex;align-items:center;gap:14px"><div class="plate-d"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V5.2a.6.6 0 0 1 .9-.5c3 1.7 6.1-1.7 9.1 0a.6.6 0 0 1 .3.5v7.6a.6.6 0 0 1-.9.5c-3-1.7-6.1 1.7-9.1 0"/></svg></div><span class="mono" style="font-size:11px;letter-spacing:.12em;color:#f99c0b;font-weight:600">THE FLAGSHIP</span></div><h3 style="font-size:19px;font-weight:600;margin-top:16px;color:#ffffff">All seven, assembled</h3><p class="ct" style="color:#cfdedb">One product you can defend end to end, down to the OS layer.</p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px"><span class="tagd">RAG search</span><span class="tagd">Queues</span><span class="tagd">Real-time</span></div></div>
+</div>
+<div class="rv card" style="margin-top:18px;padding:26px 28px;display:flex;flex-wrap:wrap;gap:18px;align-items:center">
+<div class="plate"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.4"/><path d="M12 7.4V12l3 2.1"/></svg></div>
+<p style="font-size:16px;flex:1 1 320px;min-width:0"><strong>One step a day.</strong> <span style="color:#466e6c">A lesson and a daily challenge unlock each day, inside Safe Exam Browser. Monthly exams in the college lab from month three.</span></p>
+</div>
+</div>
+</section>
+
+<!-- ============ NO AI (DARK, FEATURED) ============ -->
+<section id="noai" style="background:#043e3f;padding:124px 0;scroll-margin-top:76px">
+<div class="wrap">
+<div class="rv" style="max-width:820px">
+<p class="eye" style="color:#f99c0b">The hard rule</p>
+<h2 class="h2" style="color:#ffffff;font-size:58px;max-width:15ch">No AI. Until you have earned it.</h2>
+<p style="font-size:21px;color:#cfdedb;margin-top:22px;line-height:1.55">AI is not banned forever — it is sequenced. You become the engineer who can judge the output before you are handed the tool that produces it.</p>
+</div>
+
+<div class="rv" style="background:#0f5c54;border-radius:18px;padding:36px 38px;margin-top:44px;box-shadow:inset 0 0 0 2px #f99c0b">
+<p class="mono" style="font-size:12.5px;letter-spacing:.14em;color:#ffc56b;font-weight:600">WHERE AI IS BLOCKED OUTRIGHT</p>
+<p style="font-size:30px;font-family:Poppins,sans-serif;font-weight:600;color:#ffffff;margin-top:14px;max-width:24ch;line-height:1.2">Every lesson. Every exercise. Every exam. Every capstone.</p>
+<p style="font-size:17px;color:#cfdedb;margin-top:16px;max-width:62ch">All of it runs inside Safe Exam Browser — no other tabs, no assistants, no second screen, no copy-paste from outside. A script, not an AI, decides whether your code works.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:14px;margin-top:30px">
+<div style="background:rgba(255,255,255,.1);border-radius:12px;padding:20px"><div class="mono" style="font-size:36px;font-weight:600;color:#ffb340">100%</div><p style="font-size:13.5px;color:#cfdedb;margin-top:5px">of learning in exam mode</p></div>
+<div style="background:rgba(255,255,255,.1);border-radius:12px;padding:20px"><div class="mono" style="font-size:36px;font-weight:600;color:#ffffff">1</div><p style="font-size:13.5px;color:#cfdedb;margin-top:5px">session per student</p></div>
+<div style="background:rgba(255,255,255,.1);border-radius:12px;padding:20px"><div class="mono" style="font-size:36px;font-weight:600;color:#ffffff">0</div><p style="font-size:13.5px;color:#cfdedb;margin-top:5px">tests sent to the browser</p></div>
+</div>
+</div>
+
+<p class="rv mono" style="font-size:12px;letter-spacing:.14em;color:#6fd3aa;font-weight:600;margin:52px 0 18px">THE SEQUENCE · MASTER IT FIRST, THEN AI</p>
+<div class="rv" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr));gap:14px">
+<div class="tile" style="background:#224b47;border-radius:12px;padding:22px"><p class="mono" style="font-size:11px;letter-spacing:.14em;color:#6fd3aa;font-weight:600">STEP 1</p><h3 style="font-size:20px;font-weight:600;margin-top:8px;color:#ffffff">Manual</h3><p style="font-size:13.5px;color:#a9c0be;margin-top:6px">By hand. No shortcuts.</p></div>
+<div class="tile" style="background:#224b47;border-radius:12px;padding:22px"><p class="mono" style="font-size:11px;letter-spacing:.14em;color:#6fd3aa;font-weight:600">STEP 2</p><h3 style="font-size:20px;font-weight:600;margin-top:8px;color:#ffffff">Understand</h3><p style="font-size:13.5px;color:#a9c0be;margin-top:6px">Why every line exists.</p></div>
+<div class="tile" style="background:#224b47;border-radius:12px;padding:22px"><p class="mono" style="font-size:11px;letter-spacing:.14em;color:#6fd3aa;font-weight:600">STEP 3</p><h3 style="font-size:20px;font-weight:600;margin-top:8px;color:#ffffff">Analyse</h3><p style="font-size:13.5px;color:#a9c0be;margin-top:6px">Break it. Debug it.</p></div>
+<div class="tile" style="background:#224b47;border-radius:12px;padding:22px"><p class="mono" style="font-size:11px;letter-spacing:.14em;color:#6fd3aa;font-weight:600">STEP 4</p><h3 style="font-size:20px;font-weight:600;margin-top:8px;color:#ffffff">Repeat</h3><p style="font-size:13.5px;color:#a9c0be;margin-top:6px">Until it's second nature.</p></div>
+<div class="tile" style="background:#0f5c54;border-radius:12px;padding:22px;box-shadow:inset 0 0 0 1.5px rgba(168,214,255,.7)"><p class="mono" style="font-size:11px;letter-spacing:.14em;color:#a8d6ff;font-weight:600">ONLY THEN</p><h3 style="font-size:20px;font-weight:600;margin-top:8px;color:#ffffff">AI</h3><p style="font-size:13.5px;color:#cfdedb;margin-top:6px">To go faster — not to think for you.</p></div>
+</div>
+
+<p class="rv mono" style="font-size:12px;letter-spacing:.14em;color:#6fd3aa;font-weight:600;margin:52px 0 18px">HOW IT IS ENFORCED</p>
+<div class="rv" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:10px">
+<div class="tile" style="background:#043e3f;padding:22px;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22);display:flex;gap:14px;align-items:flex-start"><span style="color:#6fd3aa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.6" y="10.4" width="14.8" height="9.6" rx="2.2"/><path d="M8 10.4V7.6a4 4 0 0 1 8 0v2.8"/></svg></span><div><h3 style="font-size:16px;font-weight:600;color:#ffffff">Safe Exam Browser</h3><p style="font-size:13.5px;color:#9fb8b6;margin-top:5px">No other tabs, apps or AI tools.</p></div></div>
+<div class="tile" style="background:#043e3f;padding:22px;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22);display:flex;gap:14px;align-items:flex-start"><span style="color:#6fd3aa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.2" r="3.8"/><path d="M5 20c0-3.6 3.1-5.6 7-5.6s7 2 7 5.6"/></svg></span><div><h3 style="font-size:16px;font-weight:600;color:#ffffff">One student, one session</h3><p style="font-size:13.5px;color:#9fb8b6;margin-top:5px">Accounts cannot be shared.</p></div></div>
+<div class="tile" style="background:#043e3f;padding:22px;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22);display:flex;gap:14px;align-items:flex-start"><span style="color:#6fd3aa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.2 12S6.5 5.8 12 5.8 20.8 12 20.8 12 17.5 18.2 12 18.2 3.2 12 3.2 12Z"/><path d="m4.5 19.5 15-15"/></svg></span><div><h3 style="font-size:16px;font-weight:600;color:#ffffff">Hidden-test grading</h3><p style="font-size:13.5px;color:#9fb8b6;margin-top:5px">Graded against tests you never see.</p></div></div>
+<div class="tile" style="background:#043e3f;padding:22px;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22);display:flex;gap:14px;align-items:flex-start"><span style="color:#6fd3aa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3.2" width="6" height="11" rx="3"/><path d="M5.6 11.6a6.4 6.4 0 0 0 12.8 0M12 18v2.8"/></svg></span><div><h3 style="font-size:16px;font-weight:600;color:#ffffff">Viva on your own code</h3><p style="font-size:13.5px;color:#9fb8b6;margin-top:5px">Questioned on exactly what you wrote.</p></div></div>
+<div class="tile" style="background:#043e3f;padding:22px;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22);display:flex;gap:14px;align-items:flex-start"><span style="color:#6fd3aa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13.2h3.4l2.2-6.4 3.4 11.2 2.4-7.2 1.6 2.4H21"/></svg></span><div><h3 style="font-size:16px;font-weight:600;color:#ffffff">Behaviour telemetry</h3><p style="font-size:13.5px;color:#9fb8b6;margin-top:5px">Typing rhythm and pastes feed the scorecard.</p></div></div>
+<div class="tile" style="background:#043e3f;padding:22px;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22);display:flex;gap:14px;align-items:flex-start"><span style="color:#6fd3aa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.8" y="4.6" width="18.4" height="12" rx="2"/><path d="M8 20h8M12 16.6V20"/><path d="m9 9 6 4.2"/></svg></span><div><h3 style="font-size:16px;font-weight:600;color:#ffffff">No second screens</h3><p style="font-size:13.5px;color:#9fb8b6;margin-top:5px">Mirroring blocked, always full screen.</p></div></div>
+</div>
+<div class="rv" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:18px;margin-top:40px">
+<div class="tile" style="background:#224b47;border-radius:12px;padding:20px"><h3 style="font-size:15.5px;font-weight:600;color:#ffffff">Data hosted in India</h3><p style="font-size:13px;color:#a9c0be;margin-top:5px">Google Cloud, Mumbai.</p></div>
+<div class="tile" style="background:#224b47;border-radius:12px;padding:20px"><h3 style="font-size:15.5px;font-weight:600;color:#ffffff">Built for DPDPA 2023</h3><p style="font-size:13px;color:#a9c0be;margin-top:5px">Consent-first, named grievance officer.</p></div>
+<div class="tile" style="background:#224b47;border-radius:12px;padding:20px"><h3 style="font-size:15.5px;font-weight:600;color:#ffffff">Encryption</h3><p style="font-size:13px;color:#a9c0be;margin-top:5px">In transit and at rest.</p></div>
+<div class="tile" style="background:#224b47;border-radius:12px;padding:20px"><h3 style="font-size:15.5px;font-weight:600;color:#ffffff">In-house streaming</h3><p style="font-size:13px;color:#a9c0be;margin-top:5px">Never public video links.</p></div>
+</div>
+</div>
+</section>
+
+<!-- ============ OUTCOMES ============ -->
+<section class="sec" style="background:#f5f8f6">
+<div class="wrap">
+<div class="rv">
+<p class="eye" style="color:#466e6c">Outcomes</p>
+<h2 class="h2" style="max-width:20ch">One programme, five entry-level roles</h2>
+<p class="lede">Core skill areas each role needs, that the beta teaches.</p>
+<div style="margin-top:40px;background:#ffffff;border-radius:14px;padding:10px 26px 18px;box-shadow:0 1px 2px rgba(4,62,63,.05),0 10px 26px rgba(4,62,63,.06),inset 0 0 0 1px rgba(4,62,63,.1)">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px 28px;align-items:center;padding:16px 0;box-shadow:inset 0 -1px 0 rgba(4,62,63,.12)"><strong style="font-size:15.5px">SDE-1 (product companies)</strong><div style="display:flex;align-items:center;gap:14px"><span style="flex:1;height:9px;background:#e4eae6;border-radius:5px;overflow:hidden;display:block"><span style="display:block;height:9px;width:100%;background:#0b6b4c;border-radius:5px"></span></span><span class="mono" style="font-size:13px;color:#466e6c;min-width:32px">6/6</span></div></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px 28px;align-items:center;padding:16px 0;box-shadow:inset 0 -1px 0 rgba(4,62,63,.12)"><strong style="font-size:15.5px">Backend engineer</strong><div style="display:flex;align-items:center;gap:14px"><span style="flex:1;height:9px;background:#e4eae6;border-radius:5px;overflow:hidden;display:block"><span style="display:block;height:9px;width:100%;background:#0b6b4c;border-radius:5px"></span></span><span class="mono" style="font-size:13px;color:#466e6c;min-width:32px">8/8</span></div></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px 28px;align-items:center;padding:16px 0;box-shadow:inset 0 -1px 0 rgba(4,62,63,.12)"><strong style="font-size:15.5px">Full-stack engineer</strong><div style="display:flex;align-items:center;gap:14px"><span style="flex:1;height:9px;background:#e4eae6;border-radius:5px;overflow:hidden;display:block"><span style="display:block;height:9px;width:83.3%;background:#0b6b4c;border-radius:5px"></span></span><span class="mono" style="font-size:13px;color:#466e6c;min-width:32px">5/6</span></div></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px 28px;align-items:center;padding:16px 0;box-shadow:inset 0 -1px 0 rgba(4,62,63,.12)"><strong style="font-size:15.5px">Frontend engineer</strong><div style="display:flex;align-items:center;gap:14px"><span style="flex:1;height:9px;background:#e4eae6;border-radius:5px;overflow:hidden;display:block"><span style="display:block;height:9px;width:75%;background:#b87200;border-radius:5px"></span></span><span class="mono" style="font-size:13px;color:#466e6c;min-width:32px">6/8</span></div></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px 28px;align-items:center;padding:16px 0"><strong style="font-size:15.5px">Data analyst</strong><div style="display:flex;align-items:center;gap:14px"><span style="flex:1;height:9px;background:#e4eae6;border-radius:5px;overflow:hidden;display:block"><span style="display:block;height:9px;width:50%;background:#b87200;border-radius:5px"></span></span><span class="mono" style="font-size:13px;color:#466e6c;min-width:32px">2/4</span></div></div>
+</div>
+</div>
+
+<div class="rv">
+<h3 style="font-size:30px;font-weight:600;margin-top:84px;max-width:23ch;letter-spacing:-0.03em">The more you put in, the higher the band</h3>
+<p class="ct" style="margin-top:12px">Indicative first-job packages, from published 2026 fresher bands in India.</p>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))">
+<div class="card"><p class="mono" style="font-size:11px;letter-spacing:.14em;color:#466e6c;font-weight:600">SEGMENT 1</p><h3 style="font-size:20px;font-weight:600;margin-top:8px">Completes the cohort</h3><p class="mono" style="font-size:29px;font-weight:600;color:#0b6b4c;margin-top:12px">₹5–7 LPA</p><p class="ct" style="font-size:13.5px;margin-top:14px">All 16 months and the seven capstones. IT services standard tracks.</p></div>
+<div class="card"><p class="mono" style="font-size:11px;letter-spacing:.14em;color:#466e6c;font-weight:600">SEGMENT 2</p><h3 style="font-size:20px;font-weight:600;margin-top:8px">Scores well in exams</h3><p class="mono" style="font-size:29px;font-weight:600;color:#0b6b4c;margin-top:12px">₹7–12 LPA</p><p class="ct" style="font-size:13.5px;margin-top:14px">Top scores in graded assessments and vivas. Premium service tracks, early-stage startups.</p></div>
+<div class="card" style="box-shadow:0 1px 2px rgba(4,62,63,.06),0 14px 34px rgba(4,62,63,.14),inset 0 0 0 2px #043e3f"><p class="mono" style="font-size:11px;letter-spacing:.14em;color:#466e6c;font-weight:600">SEGMENT 3</p><h3 style="font-size:20px;font-weight:600;margin-top:8px">Challenges + mock interviews</h3><p class="mono" style="font-size:29px;font-weight:600;color:#043e3f;margin-top:12px">₹12–22 LPA</p><p class="ct" style="font-size:13.5px;margin-top:14px">Every daily challenge, plus cleared mocks. Product companies, funded startups, GCCs.</p></div>
+</div>
+<div style="background:#fff7ea;border-radius:13px;padding:24px 26px;margin-top:20px;box-shadow:inset 0 0 0 1.5px rgba(249,156,11,.55)">
+<p style="font-size:15.5px;line-height:1.55"><strong>These are market ranges, not a promise.</strong> Offers depend on the company, the city and your own interview. Neither Giometry nor Swadharini Enterprises Pvt. Ltd. guarantees placement or a package.</p>
+<p style="font-size:12.5px;color:#5d4a2a;margin-top:10px">Sources: 2026 fresher bands for TCS Ninja, Digital and Prime (NQT); FACE Prep, Futurense and Jobrise 2026 benchmarks.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ FOR COLLEGES ============ -->
+<section style="background:#043e3f;padding:116px 0;scroll-margin-top:76px" id="colleges">
+<div class="wrap">
+<div class="rv">
+<p class="eye" style="color:#f99c0b">For colleges</p>
+<h2 class="h2" style="color:#ffffff;max-width:20ch">Free for the college. Voluntary for students.</h2>
+<p style="font-size:19px;color:#cfdedb;max-width:620px;margin-top:18px">Platform and placement portal free for a founding partner's first batch, one year.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:18px;margin-top:44px">
+<div class="tile" style="background:#224b47;border-radius:13px;padding:24px"><h3 style="font-size:17px;font-weight:600;color:#ffffff">Free workspace</h3><p style="font-size:13.5px;color:#a9c0be;margin-top:6px">By batch and department, multiple admins.</p></div>
+<div class="tile" style="background:#224b47;border-radius:13px;padding:24px"><h3 style="font-size:17px;font-weight:600;color:#ffffff">Faculty view</h3><p style="font-size:13.5px;color:#a9c0be;margin-top:6px">Progress, streaks and scorecards. Curriculum locked.</p></div>
+<div class="tile" style="background:#224b47;border-radius:13px;padding:24px"><h3 style="font-size:17px;font-weight:600;color:#ffffff">Skill scorecards</h3><p style="font-size:13.5px;color:#a9c0be;margin-top:6px">Shortlist on real ability, not CGPA.</p></div>
+<div class="tile" style="background:#224b47;border-radius:13px;padding:24px"><h3 style="font-size:17px;font-weight:600;color:#ffffff">Placement portal</h3><p style="font-size:13.5px;color:#a9c0be;margin-top:6px">Mocks, then introductions matched on scorecards.</p></div>
+<div class="tile" style="background:#224b47;border-radius:13px;padding:24px"><h3 style="font-size:17px;font-weight:600;color:#ffffff">Founding-partner status</h3><p style="font-size:13.5px;color:#a9c0be;margin-top:6px">Direct input into the beta.</p></div>
+<div class="tile" style="background:#224b47;border-radius:13px;padding:24px"><h3 style="font-size:17px;font-weight:600;color:#ffffff">Nothing taken back</h3><p style="font-size:13.5px;color:#a9c0be;margin-top:6px">Workspace turns read-only. Students keep what they earned.</p></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:22px;margin-top:36px;padding-top:36px;border-top:1px solid rgba(255,255,255,.2)">
+<div><h3 style="font-size:20px;font-weight:600;color:#ffffff">Your only investment: lab time</h3><p style="font-size:14.5px;color:#a9c0be;margin-top:10px">Labs for the monthly exams from month three, one fixed weekend. A faculty coordinator and one IT contact.</p></div>
+<div><h3 style="font-size:20px;font-weight:600;color:#ffffff">You handle no money</h3><p style="font-size:14.5px;color:#a9c0be;margin-top:10px">Students pay Swadharini Enterprises directly and get a GST invoice. Enrolment is voluntary, never tied to marks or attendance.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section style="background:#ffffff;padding:116px 0;scroll-margin-top:76px" id="join">
+<div class="wrap rv">
+<div style="background:#043e3f;border-radius:20px;padding:60px 52px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:34px;align-items:center">
+<div>
+<p class="eye" style="color:#f99c0b">Talk to us</p>
+<h2 class="h2" style="color:#ffffff;font-size:42px;max-width:16ch">Founding partner colleges for cohort 01</h2>
+<p style="font-size:17px;color:#cfdedb;margin-top:16px;max-width:46ch">A 45-minute walkthrough with a live sample lesson, then the vendor pack for your due diligence.</p>
+</div>
+<div>
+<h3 style="font-size:26px;font-weight:600;color:#ffffff">Iyappan, Founder</h3>
+<p style="font-size:14.5px;color:#a9c0be;margin-top:5px">Swadharini Enterprises Pvt. Ltd.</p>
+<p style="font-size:17px;margin-top:20px"><a href="mailto:iyappan.s@giometry.io" style="color:#ffffff;text-decoration:none">iyappan.s@giometry.io</a></p>
+<p style="font-size:17px;margin-top:8px"><a href="tel:+919884954552" style="color:#ffffff;text-decoration:none">+91 98849 54552</a></p>
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:24px">
+<a class="btn" data-open-demo href="mailto:iyappan.s@giometry.io?subject=Giometry%20beta%20cohort%2001%20-%20walkthrough%20request&amp;body=Hello%20Iyappan%2C%0D%0A%0D%0AWe%20would%20like%20a%20walkthrough%20of%20the%20Giometry%20beta%20for%20our%20college.%0D%0A%0D%0ACollege%3A%0D%0ADepartments%3A%0D%0AApproximate%20number%20of%20students%3A%0D%0APreferred%20day%20and%20time%3A%0D%0A%0D%0AName%20and%20role%3A%0D%0APhone%3A" style="background:#f99c0b;color:#043e3f">Request a walkthrough</a>
+<a class="btn" href="https://wa.me/919884954552?text=Hi%20Iyappan%2C%20we%27d%20like%20a%20walkthrough%20of%20the%20Giometry%20beta%20for%20our%20college." target="_blank" rel="noopener" style="background:#25d366;color:#043e3f;display:inline-flex;align-items:center;gap:9px"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-11.9 7.6L4 20.5l1.4-4.4A8.4 8.4 0 1 1 20.5 11.6Z"/></svg>WhatsApp</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer style="background:#042e2f;padding:40px 0">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between">
+<div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+<span style="display:inline-flex;align-items:center;gap:10px;background:#ffffff;border-radius:999px;padding:9px 19px">
+<svg viewBox="0 0 695.372 494.933" width="32" height="23" aria-hidden="true"><path d="M350.32 0 441.044 158.726H259.597L350.32 0Z" fill="#043e3f"/><path d="M350.32 334.382 441.044 175.656H259.597L350.32 334.382Z" fill="#043e3f"/><path d="M695.372 412.687 554.829 493.829V331.544L695.372 412.687Z" fill="#119b6f"/><path d="M400.056 412.687 540.599 493.829V331.544L400.056 412.687Z" fill="#119b6f"/><path d="M302.704 411.76 158.645 494.933V328.588L302.704 411.76Z" fill="#119b6f"/><path d="M0 411.76 144.059 494.933V328.588L0 411.76Z" fill="#119b6f"/><circle cx="351.379" cy="412.686" r="38.094" fill="#f99c0b"/></svg>
+<span style="font-family:Poppins,sans-serif;font-weight:700;font-size:19px;color:#043e3f;letter-spacing:-0.02em">Giometry<span style="color:#f99c0b">.io</span></span>
+</span>
+<span class="mono" style="font-size:13.5px;color:#6fd3aa">Explore. Excel. Evolve.</span>
+</div>
+<p class="mono" style="font-size:12.5px;color:#8aa5a3">Swadharini Enterprises Pvt. Ltd. · GSTIN 33ABOCS4507N1ZW · CIN U62013TN2024PTC173930</p>
+</div>
+</footer>
+
+</div>
+
+<!-- ===== Walkthrough form modal =====
+     Paste your Zoho Forms embed URL into ZOHO_FORM_URL below.
+     Leave it empty and the button keeps its mailto behaviour. -->
+<style>
+#demo-modal{border:none;border-radius:18px;padding:0;width:min(900px,95vw);max-width:none;max-height:none;box-shadow:0 30px 80px rgba(4,62,63,.35)}
+#demo-modal::backdrop{background:rgba(4,62,63,.55)}
+.dm-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px;background:#043e3f}
+.dm-head h2{margin:0;font-family:Poppins,sans-serif;font-size:19px;font-weight:600;color:#fff;letter-spacing:-0.02em}
+#demo-close{background:rgba(255,255,255,.14);color:#fff;border:none;width:34px;height:34px;border-radius:9px;font-size:21px;line-height:1;cursor:pointer}
+#demo-close:hover{background:rgba(255,255,255,.26)}
+#demo-frame{display:block;width:100%;height:calc(94vh - 70px);border:0;background:#fff}
+</style>
+<dialog id="demo-modal" aria-labelledby="demo-modal-title">
+<div class="dm-head">
+<h2 id="demo-modal-title">Request a walkthrough</h2>
+<button type="button" id="demo-close" aria-label="Close">&times;</button>
+</div>
+<iframe id="demo-frame" title="Walkthrough request form" src="about:blank" loading="lazy"></iframe>
+</dialog>
+<script>
+(function () {
+  // ─────────────────────────────────────────────────────────────
+  // Zoho Forms → your form → Share → Embed → copy the iframe src.
+  // It looks like: https://forms.zohopublic.in/.../form/.../formperma/...
+  var ZOHO_FORM_URL = "https://forms.zohopublic.in/giometry1/form/giomertydemoenquiry/formperma/Ck4tZst6yYWZswlaLfmE2y2_1dUujRg86J4QTo5nk44";
+  // ─────────────────────────────────────────────────────────────
+
+  if (!ZOHO_FORM_URL) return;           // not set yet: leave mailto alone
+
+  var modal = document.getElementById("demo-modal");
+  var frame = document.getElementById("demo-frame");
+  if (!modal || !frame || typeof modal.showModal !== "function") return;
+
+  document.querySelectorAll("[data-open-demo]").forEach(function (el) {
+    el.addEventListener("click", function (e) {
+      e.preventDefault();
+      if (!frame.src || frame.src === "about:blank") frame.src = ZOHO_FORM_URL;
+      modal.showModal();
+    });
+  });
+
+  document.getElementById("demo-close").addEventListener("click", function () {
+    modal.close();
+  });
+  modal.addEventListener("click", function (e) {
+    if (e.target === modal) modal.close();   // click the backdrop to dismiss
+  });
+})();
+</script>
+
+</body>
+</html>
