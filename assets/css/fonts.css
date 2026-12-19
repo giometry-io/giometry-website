@@ -1,0 +1,6 @@
+/* Roobert (Displaay) is a licensed font, so it is self-hosted rather than loaded
+   from a CDN. Put the licensed files in assets/fonts/ with these names; until
+   they are there the stack in site.css falls back to General Sans. */
+@font-face { font-family: "Roobert"; src: local("Roobert Regular"), local("Roobert-Regular"), url("../fonts/Roobert-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Roobert"; src: local("Roobert Medium"), local("Roobert-Medium"), url("../fonts/Roobert-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Roobert"; src: local("Roobert SemiBold"), local("Roobert-SemiBold"), url("../fonts/Roobert-SemiBold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
